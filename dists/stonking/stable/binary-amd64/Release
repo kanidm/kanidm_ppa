@@ -1,0 +1,7 @@
+Origin: . stonking
+Label: . stonking
+Archive: stonking
+Suite: stonking
+Codename: stonking
+Architecture: amd64
+Component: stable

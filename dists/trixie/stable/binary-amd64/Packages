@@ -1,0 +1,176 @@
+Package: kanidm
+Priority: optional
+Section: admin
+Installed-Size: 24404
+Maintainer: James Hodgkinson <james@terminaloutcomes.com>
+Architecture: amd64
+Version: 1.12.3-202612080538+164fe17
+Depends: libc6, libudev1
+Filename: pool/trixie/stable/k/kanidm/kanidm_1.12.3-202612080538+164fe17_amd64.deb
+Size: 7137008
+MD5sum: 0705cf778503800f5dae6f6493d41580
+SHA1: a33da4c5dfa300465ee2bf5fae982b0749393481
+SHA256: c5d99c25ae7d03504f93544501f97239170cd891f37a870b9b86a713f8f6dbe2
+SHA512: 435c8c4fdbb2d5302f4ef3448e09b4137c935bfc2b392e59d11549625fdb0c3a6b9ce9cce6f53ea77681c48cda9fe88ad768aa74da2b795f0e7bbc97e4125471
+Description: Kanidm Client Tools
+Homepage: https://kanidm.github.io/kanidm/stable/
+Multi-Arch: foreign
+
+Package: kanidm
+Priority: optional
+Section: admin
+Installed-Size: 24346
+Maintainer: James Hodgkinson <james@terminaloutcomes.com>
+Architecture: amd64
+Version: 1.11.3-202612080535+de35de0
+Depends: libc6, libudev1
+Filename: pool/trixie/stable/k/kanidm/kanidm_1.11.3-202612080535+de35de0_amd64.deb
+Size: 7145112
+MD5sum: 9460d7432882b0dd03cec2dd0f203087
+SHA1: 408c4b8fd7137a0d1e627f22dda8f795d6c6dc44
+SHA256: 39ee273ee2b0faa8f5b4b99268729825e9a720668e770eedad7db9913e8080aa
+SHA512: 09e3deeb347eaeda4b05f52f34d86e9ca3636f7db23f8de5e2a3048d2f2e42fbdfc559e355356d7cd1c7ba3ca5f9c9383aa0ae06ae807449729e005ca8458cbc
+Description: Kanidm Client Tools
+Homepage: https://github.com/kanidm/kanidm/
+Multi-Arch: foreign
+
+Package: kanidm-unixd
+Priority: optional
+Section: network
+Installed-Size: 22417
+Maintainer: James Hodgkinson <james@terminaloutcomes.com>
+Architecture: amd64
+Version: 1.12.3-202612080538+164fe17
+Depends: libc6, libnss-kanidm (= 1.12.3-202612080538+164fe17), libpam-kanidm (= 1.12.3-202612080538+164fe17), tpm-udev
+Filename: pool/trixie/stable/k/kanidm-unixd/kanidm-unixd_1.12.3-202612080538+164fe17_amd64.deb
+Size: 5668572
+MD5sum: 754fa55be70e6d508995f17cc408e114
+SHA1: 80a6fa7ce7c158065635ccd215db100add329b58
+SHA256: 2c7fe914620d10082e83c938dc73278ab1831f5269615b3730ca2c0f9167036b
+SHA512: ac479139cc6a4dc4b4c48201704680df34910fa08db42e3ab48a73be0928e8a3a4037be19093ab3d142e9ec04f6a520bc272e26de95fbbafe7e01112ce2c47e7
+Description: Kanidm Unix Integration and Identity Resolver
+Homepage: https://github.com/kanidm/kanidm/
+Multi-Arch: foreign
+
+Package: kanidm-unixd
+Priority: optional
+Section: network
+Installed-Size: 22099
+Maintainer: James Hodgkinson <james@terminaloutcomes.com>
+Architecture: amd64
+Version: 1.11.3-202612080535+de35de0
+Depends: libc6, libnss-kanidm (= 1.11.3-202612080535+de35de0), libpam-kanidm (= 1.11.3-202612080535+de35de0), tpm-udev
+Filename: pool/trixie/stable/k/kanidm-unixd/kanidm-unixd_1.11.3-202612080535+de35de0_amd64.deb
+Size: 5567768
+MD5sum: 00e5019171e4430a404659c4ca574fa3
+SHA1: d00b1ed20f41f74f9bb1982594e52f5ca067c95c
+SHA256: c2411e75b149fda8084e432237a1f418059eec13911df1634571827876358312
+SHA512: 5aa0782ab7b9601472e33b587fe37c49c7c2dd543300665e39b8f70249a5a93ae9a036fd942c79bc0c82967c8ab5d3aa8e94b127bc91628ab77ae94cf0668a4b
+Description: Kanidm Unix Integration and Identity Resolver
+Homepage: https://github.com/kanidm/kanidm/
+Multi-Arch: foreign
+
+Package: kanidmd
+Priority: optional
+Section: network
+Installed-Size: 57093
+Maintainer: James Hodgkinson <james@terminaloutcomes.com>
+Architecture: amd64
+Version: 1.12.3-202612080538+164fe17
+Depends: libc6, tpm-udev
+Filename: pool/trixie/stable/k/kanidmd/kanidmd_1.12.3-202612080538+164fe17_amd64.deb
+Size: 13915564
+MD5sum: eb985f020babb86cd749657ab85cb2d2
+SHA1: 60046095c46b380b1f37e2a25b8651d47b620ccb
+SHA256: eaa49edc67e912ab2da4a0b84cbf432fc3293e71638cd363cba3310174af8a26
+SHA512: fdca504e2b460ad94bc321d1fd89c2a5ab01a82f7f162a78deac34523820ea03700a06837db0db69019b742d36ceb7c60f40fedbda599589292b42be46949298
+Description: Kanidm Server Daemon
+Homepage: https://docs.rs/kanidm/latest/kanidm/
+
+Package: kanidmd
+Priority: optional
+Section: network
+Installed-Size: 56276
+Maintainer: James Hodgkinson <james@terminaloutcomes.com>
+Architecture: amd64
+Version: 1.11.3-202612080535+de35de0
+Depends: libc6, tpm-udev
+Filename: pool/trixie/stable/k/kanidmd/kanidmd_1.11.3-202612080535+de35de0_amd64.deb
+Size: 13921432
+MD5sum: a61fff3535d2205cca1383600fe3dd2a
+SHA1: a7f3d33ae296dfca091ea9368f15b5f540286227
+SHA256: a303d896af98fd872c2f0406d2dfd1e85be2a31c59d8ed3ac3789b528fc125cb
+SHA512: 3fe1ff9d6da11fe030bee82ccd7ad22ff9898dedc2c9fe64002a2d0b5e5a227b9961364b25bcaa266967edb4ef63a1ce7af686b2b89bda88e217b2244389e8cd
+Description: Kanidm Server Daemon
+Homepage: https://github.com/kanidm/kanidm/
+
+Package: libnss-kanidm
+Priority: optional
+Section: network
+Installed-Size: 6092
+Maintainer: James Hodgkinson <james@terminaloutcomes.com>
+Architecture: amd64
+Version: 1.12.3-202612080538+164fe17
+Filename: pool/trixie/stable/libn/libnss-kanidm/libnss-kanidm_1.12.3-202612080538+164fe17_amd64.deb
+Size: 1162496
+MD5sum: 57fa180c9d73d6b5d98219dab86264aa
+SHA1: 3fee14e4dc540f4a5c5205f2600ae49643eac6d0
+SHA256: 6bd20142a0c87e3b7a960f1aac73bde70c90c311a0a404b6dce0b9f14f5d0547
+SHA512: 16eafb802e93546749078f42948ca2b2eff92d4d114c85ddb4f0504b27f2662155a12ed2b06ee87b3cda9e62510fb701db09915399fe0eaa397e3c8718bb444b
+Description: Kanidm NSS module
+Homepage: https://github.com/kanidm/kanidm/
+Multi-Arch: foreign
+
+Package: libnss-kanidm
+Priority: optional
+Section: network
+Installed-Size: 5630
+Maintainer: James Hodgkinson <james@terminaloutcomes.com>
+Architecture: amd64
+Version: 1.11.3-202612080535+de35de0
+Filename: pool/trixie/stable/libn/libnss-kanidm/libnss-kanidm_1.11.3-202612080535+de35de0_amd64.deb
+Size: 1188388
+MD5sum: de2ea4fe2c86f1f7926daa2f65bb806b
+SHA1: 3c5e71d9cc69a223ccf7e757cabcd207c15ddf43
+SHA256: 062dd83e087cc41ec52a0c9ec12ffc6bb7650e1d93820f3f6b03583ea585f4d6
+SHA512: f78d7f17090beb77d86bfb077995e3b7074b68d62745f4ec52b8827274f5384cb92137220f218ad3a67871026cbf368240c9154a3522ee470935d19bb1f31fbe
+Description: Kanidm NSS module
+Homepage: https://github.com/kanidm/kanidm/
+Multi-Arch: foreign
+
+Package: libpam-kanidm
+Priority: optional
+Section: network
+Installed-Size: 8508
+Maintainer: James Hodgkinson <james@terminaloutcomes.com>
+Architecture: amd64
+Version: 1.12.3-202612080538+164fe17
+Depends: libc6, libpam0g
+Filename: pool/trixie/stable/libp/libpam-kanidm/libpam-kanidm_1.12.3-202612080538+164fe17_amd64.deb
+Size: 1604216
+MD5sum: 71651301239e20ec3e2e47fc73a67897
+SHA1: 0509f8e965be363f415b68f626c858ae475b8732
+SHA256: 64644299b745e6d7aa00c2bf1ee5897d1c66e7e55f8e9f244c6b693e8663f76c
+SHA512: 8877c8e852ca1915d877da0e8aba526677348deca0d8bfae565c27d13171034ac58c048b4724bd668e65fb6bb0a0dae16c5e11acedb142eb720e2b1f5e8db68b
+Description: Kanidm PAM module
+Homepage: https://github.com/kanidm/kanidm/
+Multi-Arch: foreign
+
+Package: libpam-kanidm
+Priority: optional
+Section: network
+Installed-Size: 7713
+Maintainer: James Hodgkinson <james@terminaloutcomes.com>
+Architecture: amd64
+Version: 1.11.3-202612080535+de35de0
+Depends: libc6, libpam0g
+Filename: pool/trixie/stable/libp/libpam-kanidm/libpam-kanidm_1.11.3-202612080535+de35de0_amd64.deb
+Size: 1620852
+MD5sum: 5653d4119ecb991dcbcffb9ffd73ff72
+SHA1: 31565c8cd8d76c19bc0907927d12ed3bc9a5af5b
+SHA256: 5a94e0012c692b67716b33901c41204640189ffee5dd9d7e9fc7e5c41e1296bf
+SHA512: 6a7412f2b063224e68a6e40c3b017f4e1fb0f7de6518ac61c71ce8c589eaf549cd07b6fae4dc7c226c4b06f1d522749742d7b270440cd33f8464877d8b366b0f
+Description: Kanidm PAM module
+Homepage: https://github.com/kanidm/kanidm/
+Multi-Arch: foreign
+
